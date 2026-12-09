@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo de productos</title>
+    <!-- Conectar archivo CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Catálogo de productos</h1>
+        <p>Administra tus productos fácilmente</p>
+    </header>
+    <main class="contenedor">
+        <section class="formulario">
+            <h2>Agregar producto</h2>
+            <form id="formulario">
+                <input
+                    id="nombre"
+                    type="text"
+                    placeholder="Nombre del producto"
+                    required
+                >
+                <input
+                    id="precio"
+                    type="number"
+                    placeholder="Precio"
+                    min="0"
+                    step="0.01"
+                    required
+                >
+                <button type="submit">+ Agregar producto</button>
+            </form>
+        </section>
+        <section class="productos">
+            <h2>Lista de productos</h2>
+            <ul id="lista"></ul>
+        </section>
+    </main>
+    <!-- Conectar JavaScript -->
+    <script src="app.js"></script>
+</body>
+</html>
