@@ -11,7 +11,7 @@ B
 - **Mauricio Solorzano Posligua**
   - GitHub: jsolorzano7095-ship-it
 
-- **Intriago Bravo**
+- **Intriago Bravo Javier Alexander**
   - GitHub: jintriago2604-create
 
 ## Proyectos
