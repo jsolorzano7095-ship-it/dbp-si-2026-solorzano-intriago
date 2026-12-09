@@ -12,7 +12,7 @@ B
   - GitHub: jsolorzano7095-ship-it
 
 - **Intriago Bravo**
-  - GitHub: pendiente de confirmar
+  - GitHub: jintriago2604-create
 
 ## Proyectos
 
